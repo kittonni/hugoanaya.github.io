@@ -194,6 +194,7 @@ svg {
     position: absolute;
     overflow: hidden;
     right: 50vw;
+    top: 1vh;
     text-align: right;
     opacity: 0;
     visibility: hidden;
